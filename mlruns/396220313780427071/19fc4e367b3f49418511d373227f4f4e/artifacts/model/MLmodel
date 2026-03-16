@@ -1,0 +1,35 @@
+artifact_path: model
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.5
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+is_signature_from_type_hint: false
+mlflow_version: 2.20.3
+model_size_bytes: 4063
+model_uuid: 6574641e08524e23b2472d4d2479b724
+run_id: 19fc4e367b3f49418511d373227f4f4e
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "size_sqft", "required": true}, {"type": "long",
+    "name": "num_bedrooms", "required": true}, {"type": "double", "name": "age_years",
+    "required": true}, {"type": "double", "name": "distance_city_km", "required":
+    true}, {"type": "string", "name": "has_garage", "required": true}, {"type": "string",
+    "name": "neighborhood", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-03-16 11:01:41.835058'
