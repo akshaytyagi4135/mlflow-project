@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/akshaytyagi/mlflow-akshay/mlflow-project/mlruns/396220313780427071/6aee1b805f62454589a9e7db67feed48/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '396220313780427071'
+lifecycle_stage: active
+run_id: 6aee1b805f62454589a9e7db67feed48
+run_name: random_forest
+run_uuid: 6aee1b805f62454589a9e7db67feed48
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773650813803
+status: 1
+tags: []
+user_id: akshaytyagi

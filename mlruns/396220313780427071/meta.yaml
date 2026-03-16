@@ -1,0 +1,6 @@
+artifact_location: file:///Users/akshaytyagi/mlflow-akshay/mlflow-project/mlruns/396220313780427071
+creation_time: 1773650801283
+experiment_id: '396220313780427071'
+last_update_time: 1773650801283
+lifecycle_stage: active
+name: house-price-regression
